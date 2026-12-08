@@ -1,0 +1,2 @@
+model_tag,contrast_id,scope,description,n_paired_items,n_clusters,acc_A_pct,acc_B_pct,delta_A_minus_B_pp,ci95_low_pp,ci95_high_pp,p_cluster_perm,tost_p_5pp,mean_tok_A,mean_tok_B,p_cluster_perm_holm
+llama_8b,E1_vs_E0_en,en,English control: Prefill effect on English MGSM,60,60,56.666666666666664,83.33333333333334,-26.666666666666668,-38.333333333333336,-15.0,9.999000099990002e-05,0.9997479893190682,186.23333333333332,415.46666666666664,9.999000099990002e-05
